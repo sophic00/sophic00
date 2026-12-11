@@ -17,8 +17,16 @@
 
 </div>
 
-<p align="center">
-  <img src="./profile/streak.svg" alt="GitHub Streak">
-  <img src="./profile/stats.svg" alt="GitHub Stats">
-</p>
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="./profile/streak.svg" alt="GitHub Streak">
+      </td>
+      <td>
+        <img src="./profile/stats.svg" alt="GitHub Stats">
+      </td>
+    </tr>
+  </table>
+</div>
 
